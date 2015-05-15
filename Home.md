@@ -1,3 +1,5 @@
+## Internet Explorer
+
 Unlike other browsers supported by Helium, Internet Explorer sometimes requires manual configuration to set up. This page lists the known situations where this is the case.
 
 ## Internet Explorer 11
@@ -8,21 +10,9 @@ Helium uses Selenium's [InternetExplorerDriver](https://code.google.com/p/seleni
 
 To work around this problem, you need to apply a registry key. Please right-click on one of the two links below (depending on your version of Windows) and select `Save as...` to pick a download location:
 
-<center>
+[Download Registry key fix for IE 11 (32-bit Windows)](http://heliumhq.com/files/docs/ie11_win32.reg)
+[Download Registry key fix for IE 11 (64-bit Windows)](http://heliumhq.com/files/docs/ie11_win64.reg)
 
-<div class="download-table">
-
-<div class="download-table-row">
-
-<div class="download-table-cell ie11-registry-fix download-widget well well-sm text-left">[Download **Registry key fix for IE 11** (32-bit Windows)](/files/docs/ie11_win32.reg)</div>
-
-<div class="download-table-cell ie11-registry-fix download-widget well well-sm text-left">[Download **Registry key fix for IE 11** (64-bit Windows)](/files/docs/ie11_win64.reg)</div>
-
-</div>
-
-</div>
-
-</center>
 
 Then, apply the registry patch by double-clicking on it and confirming. This should resolve unsupported issues with IE 11.
 
