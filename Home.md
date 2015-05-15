@@ -33,15 +33,14 @@ http://heliumhq.com/docs/internet_explorer#protected_mode
 Then you need to update IE's security settings. To do this, select "Internet options" from the Tools menu (or the gear icon in the toolbar in later versions). Open the Security tab. At the bottom of the dialog for each of the zones ("Internet", "Local intranet", "Trusted sites" and "Restricted sites"), you should see a check box labeled "Enable Protected Mode". Set the value of the check box to the same value, either checked or unchecked, for each zone. In the following screenshots, the check box has been unchecked for all zones:
 <center>
 
-!http://prntscr.com/75fy2p!
+![](http://prntscr.com/75fy2p)
 
-!http://prntscr.com/75fya2!
+![](http://prntscr.com/75fya2)
 
 ![](http://prntscr.com/75fyda)
 
 ![](http://prntscr.com/75fyk0)
 
-![](http://tinypic.com?ref=2e49frk)
 
 _(Source: [http://jimevansmusic.blogspot.com](http://jimevansmusic.blogspot.com/2012/08/youre-doing-it-wrong-protected-mode-and.html))_
 
