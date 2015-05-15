@@ -21,7 +21,7 @@ _(Source: [https://code.google.com/p/selenium/issues/detail?id=6511](https://cod
 
 Another, more recent problem is caused by Windows update KB3025390, which was released by Microsoft in December 2014. This update breaks Selenium's support for Internet Explorer 11. You may find a workaround in the [Selenium issue on the subject](https://code.google.com/p/selenium/issues/detail?id=8302). If not, the only way we know of to get IE 11 to work again is to uninstall this update from the Windows Update management panel. This problem may also result in the `InvalidSelectorException` described below.
 
-# Protected mode settings
+## Protected mode settings
 
 If you get an exception similar to the following when starting Internet Explorer from Helium:
 
@@ -44,7 +44,7 @@ Then you need to update IE's security settings. To do this, select "Internet opt
 
 _(Source: [http://jimevansmusic.blogspot.com](http://jimevansmusic.blogspot.com/2012/08/youre-doing-it-wrong-protected-mode-and.html))_
 
-# Running local HTML pages
+## Running local HTML pages
 
 If you run local HTML pages (ie. HTML files residing on your harddisk) with Helium in IE, you may see a popup saying "Internet Explorer restricted this webpage from running scripts or ActiveX controls":
 
