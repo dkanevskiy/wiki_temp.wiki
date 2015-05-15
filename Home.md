@@ -1,5 +1,7 @@
 # Internet Explorer
 
+![](http://prntscr.com/75g5hs)
+
 Unlike other browsers supported by Helium, Internet Explorer sometimes requires manual configuration to set up. This page lists the known situations where this is the case.
 
 ## Internet Explorer 11
