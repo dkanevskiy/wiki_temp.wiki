@@ -1,8 +1,8 @@
-## Internet Explorer
+# Internet Explorer
 
 Unlike other browsers supported by Helium, Internet Explorer sometimes requires manual configuration to set up. This page lists the known situations where this is the case.
 
-# Internet Explorer 11
+## Internet Explorer 11
 
 Helium uses Selenium's [InternetExplorerDriver](https://code.google.com/p/selenium/wiki/InternetExplorerDriver) to drive IE. Unfortunately, Microsoft has not yet made IE 11 fully compatible with this driver. As a result, you may sometimes get exceptions with the following message when starting IE via Helium:
 
