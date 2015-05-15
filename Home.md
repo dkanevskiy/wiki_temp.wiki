@@ -10,9 +10,9 @@ Helium uses Selenium's [InternetExplorerDriver](https://code.google.com/p/seleni
 
 To work around this problem, you need to apply a registry key. Please right-click on one of the two links below (depending on your version of Windows) and select `Save as...` to pick a download location:
 
-![Download Registry key fix for IE 11 (32-bit Windows)](https://github.com/strongqa/howitzer/blob/gh-pages/wiki_data/ie11_win32.reg)
+[Download Registry key fix for IE 11 (32-bit Windows)](https://github.com/strongqa/howitzer/blob/gh-pages/wiki_data/ie11_win32.reg)
 
-![Download Registry key fix for IE 11 (64-bit Windows)](https://github.com/strongqa/howitzer/blob/gh-pages/wiki_data/ie11_win64.reg)
+[Download Registry key fix for IE 11 (64-bit Windows)](https://github.com/strongqa/howitzer/blob/gh-pages/wiki_data/ie11_win64.reg)
 
 
 Then, apply the registry patch by double-clicking on it and confirming. This should resolve unsupported issues with IE 11.
