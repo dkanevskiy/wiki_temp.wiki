@@ -25,7 +25,7 @@ Another, more recent problem is caused by Windows update KB3025390, which was re
 
 If you get an exception similar to the following when starting Internet Explorer from Helium:
 
-``WebDriverException: Error launching IE: Protected Mode settings`
+`WebDriverException: Error launching IE: Protected Mode settings`
 `are not the same for all zones. Please follow these steps:`
 `http://heliumhq.com/docs/internet_explorer#protected_mode``
 
