@@ -30,19 +30,17 @@ are not the same for all zones. Please follow these steps:
 http://heliumhq.com/docs/internet_explorer#protected_mode
 </pre>
 
-Then you need to update IE's security settings. To do this, select "Internet options" from the Tools menu (or the gear icon in the toolbar in later versions). Open the Security tab. At the bottom of the dialog for each of the zones ("Internet", "Local intranet", "Trusted sites" and "Restricted sites"), you should see a check box labeled "Enable Protected Mode". Set the value of the check box to the same value, either checked or unchecked, for each zone. In the following screenshots, the check box has been unchecked for all zones. Click on the images to enlarge:
-
+Then you need to update IE's security settings. To do this, select "Internet options" from the Tools menu (or the gear icon in the toolbar in later versions). Open the Security tab. At the bottom of the dialog for each of the zones ("Internet", "Local intranet", "Trusted sites" and "Restricted sites"), you should see a check box labeled "Enable Protected Mode". Set the value of the check box to the same value, either checked or unchecked, for each zone. In the following screenshots, the check box has been unchecked for all zones:
 <center>
 
-<div class="image_preview">[![Protected Mode settings for zone 'Internet'](/img/../img/docs/protected-mode-internet-small.png)](/pages/../img/docs/protected-mode-internet.png "Protected Mode settings for zone 'Internet'")</div>
+!http://prntscr.com/75fy2p!
 
-<div class="image_preview">[![Protected Mode settings for zone 'Local intranet'](/img/../img/docs/protected-mode-local-intranet-small.png)](/pages/../img/docs/protected-mode-local-intranet.png "Protected Mode settings for zone 'Local intranet'")</div>
+!http://prntscr.com/75fya2!
 
-<div class="image_preview">[![Protected Mode settings for zone 'Trusted sites'](/img/../img/docs/protected-mode-trusted-sites-small.png)](/pages/../img/docs/protected-mode-trusted-sites.png "Protected Mode settings for zone 'Trusted sites'")</div>
+!http://prntscr.com/75fyda!
 
-<div class="image_preview">[![Protected Mode settings for zone 'Restricted sites'](/img/../img/docs/protected-mode-restricted-sites-small.png)](/pages/../img/docs/protected-mode-restricted-sites.png "Protected Mode settings for zone 'Restricted sites'")</div>
+!http://prntscr.com/75fyk0!
 
-</center>
 
 _(Source: [http://jimevansmusic.blogspot.com](http://jimevansmusic.blogspot.com/2012/08/youre-doing-it-wrong-protected-mode-and.html))_
 
