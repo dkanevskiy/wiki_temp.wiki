@@ -1,4 +1,4 @@
-# Internet Explorer
+![](sq)# Internet Explorer
 
 Unlike other browsers supported by Helium, Internet Explorer sometimes requires manual configuration to set up. This page lists the known situations where this is the case.
 
@@ -37,9 +37,9 @@ Then you need to update IE's security settings. To do this, select "Internet opt
 
 !http://prntscr.com/75fya2!
 
-!http://prntscr.com/75fyda!
+![](http://prntscr.com/75fyda)
 
-!http://prntscr.com/75fyk0!
+![](http://prntscr.com/75fyk0)
 
 
 _(Source: [http://jimevansmusic.blogspot.com](http://jimevansmusic.blogspot.com/2012/08/youre-doing-it-wrong-protected-mode-and.html))_
