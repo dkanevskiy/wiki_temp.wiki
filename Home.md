@@ -1,4 +1,4 @@
-![](sq)# Internet Explorer
+# Internet Explorer
 
 Unlike other browsers supported by Helium, Internet Explorer sometimes requires manual configuration to set up. This page lists the known situations where this is the case.
 
@@ -6,7 +6,7 @@ Unlike other browsers supported by Helium, Internet Explorer sometimes requires 
 
 Helium uses Selenium's [InternetExplorerDriver](https://code.google.com/p/selenium/wiki/InternetExplorerDriver) to drive IE. Unfortunately, Microsoft has not yet made IE 11 fully compatible with this driver. As a result, you may sometimes get exceptions with the following message when starting IE via Helium:
 
-<pre class="python">Unable to get browser</pre>
+`Unable to get browser`
 
 To work around this problem, you need to apply a registry key. Please right-click on one of the two links below (depending on your version of Windows) and select `Save as...` to pick a download location:
 
