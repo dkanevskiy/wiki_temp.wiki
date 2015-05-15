@@ -48,7 +48,7 @@ _(Source: [http://jimevansmusic.blogspot.com](http://jimevansmusic.blogspot.com/
 
 If you run local HTML pages (ie. HTML files residing on your harddisk) with Helium in IE, you may see a popup saying "Internet Explorer restricted this webpage from running scripts or ActiveX controls":
 
-![](http://prntscr.com/75g3f2)
+![](https://github.com/strongqa/howitzer/blob/gh-pages/wiki_data/ie_blocked_content_popup.png)
 
 You may also get an error similar to the following when trying to use Helium with IE:
 
@@ -58,6 +58,6 @@ You may also get an error similar to the following when trying to use Helium wit
 
 To fix this, please go to "Internet options" in the Tools menu (or the gear icon in newer versions). Open the Advanced tab. Scroll down to "Security" and select "Allow active content to run in files on My Computer". Here is a screenshot for reference:
 
-![](http://prntscr.com/75g3oj)
+![](https://github.com/strongqa/howitzer/blob/gh-pages/wiki_data/ie_allow_active_content.png)
 
 If the error persists and you are running Internet Explorer 11, then it is likely that it is Windows update KB3025390 which is causing the issue. Please see above for more information.
