@@ -44,15 +44,11 @@ Then you need to update IE's security settings. To do this, select "Internet opt
 
 _(Source: [http://jimevansmusic.blogspot.com](http://jimevansmusic.blogspot.com/2012/08/youre-doing-it-wrong-protected-mode-and.html))_
 
-## Running local HTML pages
+# Running local HTML pages
 
 If you run local HTML pages (ie. HTML files residing on your harddisk) with Helium in IE, you may see a popup saying "Internet Explorer restricted this webpage from running scripts or ActiveX controls":
 
-<center>
-
-<div class="image_preview">[![Internet Explorer restricted this webpage from running scripts or ActiveX controls](/img/../img/docs/ie-restricted-activex-small.png)](/pages/../img/docs/ie-restricted-activex.png "Internet Explorer restricted this webpage from running scripts or ActiveX controls")</div>
-
-</center>
+![](http://prntscr.com/75g3f2)
 
 You may also get an error similar to the following when trying to use Helium with IE:
 
@@ -60,12 +56,8 @@ You may also get an error similar to the following when trying to use Helium wit
 `u"The xpath expression '[...]' cannot be evaluated or does`
 `notresult in a WebElement"`
 
-To fix this, please go to "Internet options" in the Tools menu (or the gear icon in newer versions). Open the Advanced tab. Scroll down to "Security" and select "Allow active content to run in files on My Computer". Here is a screenshot for reference (click to enlarge):
+To fix this, please go to "Internet options" in the Tools menu (or the gear icon in newer versions). Open the Advanced tab. Scroll down to "Security" and select "Allow active content to run in files on My Computer". Here is a screenshot for reference:
 
-<center>
-
-<div class="image_preview">[![Allow active content in IE to run local HTML files](/img/../img/docs/allow-active-content-small.png)](/pages/../img/docs/allow-active-content.png "Allow active content in IE to run local HTML files")</div>
-
-</center>
+![](http://prntscr.com/75g3oj)
 
 If the error persists and you are running Internet Explorer 11, then it is likely that it is Windows update KB3025390 which is causing the issue. Please see above for more information.
