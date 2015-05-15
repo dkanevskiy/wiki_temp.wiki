@@ -25,9 +25,9 @@ Another, more recent problem is caused by Windows update KB3025390, which was re
 
 If you get an exception similar to the following when starting Internet Explorer from Helium:
 
-`WebDriverException: Error launching IE: Protected Mode settings`
-`are not the same for all zones. Please follow these steps:`
-`http://heliumhq.com/docs/internet_explorer#protected_mode`
+`WebDriverException: Error launching IE: Protected Mode settings
+are not the same for all zones. Please follow these steps:
+http://heliumhq.com/docs/internet_explorer#protected_mode`
 
 
 Then you need to update IE's security settings. To do this, select "Internet options" from the Tools menu (or the gear icon in the toolbar in later versions). Open the Security tab. At the bottom of the dialog for each of the zones ("Internet", "Local intranet", "Trusted sites" and "Restricted sites"), you should see a check box labeled "Enable Protected Mode". Set the value of the check box to the same value, either checked or unchecked, for each zone. In the following screenshots, the check box has been unchecked for all zones:
