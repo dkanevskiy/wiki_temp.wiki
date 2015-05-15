@@ -10,25 +10,25 @@ Helium uses Selenium's [InternetExplorerDriver](https://code.google.com/p/seleni
 
 To work around this problem, you need to apply a registry key. Please right-click on one of the two links below (depending on your version of Windows) and select `Save as...` to pick a download location:
 
-`[Download Registry key fix for IE 11 (32-bit Windows)](http://heliumhq.com/files/docs/ie11_win32.reg)`
+[Download Registry key fix for IE 11 (32-bit Windows)](http://heliumhq.com/files/docs/ie11_win32.reg)
 
-`[Download Registry key fix for IE 11 (64-bit Windows)](http://heliumhq.com/files/docs/ie11_win64.reg)`
+[Download Registry key fix for IE 11 (64-bit Windows)](http://heliumhq.com/files/docs/ie11_win64.reg)
 
 
 Then, apply the registry patch by double-clicking on it and confirming. This should resolve unsupported issues with IE 11.
 
 _(Source: [https://code.google.com/p/selenium/issues/detail?id=6511](https://code.google.com/p/selenium/issues/detail?id=6511))_
 
-Another, more recent problem is caused by Windows update KB3025390, which was released by Microsoft in December 2014\. This update breaks Selenium's support for Internet Explorer 11\. You may find a workaround in the [Selenium issue on the subject](https://code.google.com/p/selenium/issues/detail?id=8302). If not, the only way we know of to get IE 11 to work again is to uninstall this update from the Windows Update management panel. This problem may also result in the `InvalidSelectorException` described below.
+Another, more recent problem is caused by Windows update KB3025390, which was released by Microsoft in December 2014. This update breaks Selenium's support for Internet Explorer 11. You may find a workaround in the [Selenium issue on the subject](https://code.google.com/p/selenium/issues/detail?id=8302). If not, the only way we know of to get IE 11 to work again is to uninstall this update from the Windows Update management panel. This problem may also result in the `InvalidSelectorException` described below.
 
-## Protected mode settings
+# Protected mode settings
 
 If you get an exception similar to the following when starting Internet Explorer from Helium:
 
-<pre>WebDriverException: Error launching IE: Protected Mode settings
-are not the same for all zones. Please follow these steps:
-http://heliumhq.com/docs/internet_explorer#protected_mode
-</pre>
+`WebDriverException: Error launching IE: Protected Mode settings`
+`are not the same for all zones. Please follow these steps:`
+`http://heliumhq.com/docs/internet_explorer#protected_mode`
+
 
 Then you need to update IE's security settings. To do this, select "Internet options" from the Tools menu (or the gear icon in the toolbar in later versions). Open the Security tab. At the bottom of the dialog for each of the zones ("Internet", "Local intranet", "Trusted sites" and "Restricted sites"), you should see a check box labeled "Enable Protected Mode". Set the value of the check box to the same value, either checked or unchecked, for each zone. In the following screenshots, the check box has been unchecked for all zones:
 <center>
